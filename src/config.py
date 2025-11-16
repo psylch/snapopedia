@@ -17,7 +17,7 @@ class AppSettings(BaseSettings):
     # Application
     debug: bool = False
     log_level: str = "INFO"
-    cors_origins: str = "http://localhost:3000,http://localhost:5173"
+    cors_origins: str = "http://localhost:3000,http://localhost:5173,http://localhost:5175"
 
     # Cloudflare R2
     r2_account_id: Optional[str] = None
